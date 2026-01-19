@@ -1236,10 +1236,10 @@ export default function Home() {
         <div className="absolute top-20 right-20 w-72 h-72 bg-blue-500/10 rounded-full blur-3xl" />
         <div className="absolute bottom-20 left-20 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl" />
         
-        <div className="relative container mx-auto max-w-7xl px-4 pt-10   xl:pt-25">
+        <div className="relative container mx-auto max-w-7xl px-4  -mt-10   xl:pt-25">
           <div className="grid md:grid-cols-2 gap-12 items-center pb-10">
             <div className="text-center md:text-left">
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-sm font-medium mb-6">
+              <div className="inline-flex items-center gap-2 px-4 py-2  mb-10 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-sm font-medium mb-6">
                 <span className="relative flex h-2 w-2">
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
@@ -1247,7 +1247,7 @@ export default function Home() {
                 Live Route Information
               </div>
               
-              <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6">
+              <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold -mt-10 leading-tight mb-6">
                 Navigate{" "}
                 <span className="bg-gradient-to-r from-blue-600 via-cyan-600 to-blue-600 bg-clip-text text-transparent">
                   Dhaka
@@ -1302,7 +1302,7 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="hidden md:block relative">
+            <div className="hidden md:block relative -mt-42">
               <div className="absolute inset-0 bg-gradient-to-br from-blue-500/20 to-cyan-500/20 rounded-3xl blur-3xl" />
               <div className="relative bg-white rounded-3xl p-8 shadow-2xl">
                 <img 
